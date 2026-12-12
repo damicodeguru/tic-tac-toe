@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101623">
+  <title>Tic Tac Toe — One more round?</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <div class="eyebrow">A tiny classic</div>
+    <h1>Tic Tac Toe</h1>
+    <p class="subtitle">Three in a row. Winner picks the next game.</p>
+    <div class="mode" role="group" aria-label="Game mode">
+      <button type="button" data-mode="computer" aria-pressed="true">Vs computer</button>
+      <button type="button" data-mode="friends" aria-pressed="false">Two players</button>
+    </div>
+    <section class="scores" aria-label="Score">
+      <div class="score x active" id="scoreX"><span class="label" id="labelX">You · X</span><span class="value" id="winsX">0</span></div>
+      <span class="dash">—</span>
+      <div class="score o" id="scoreO"><span class="label" id="labelO">CPU · O</span><span class="value" id="winsO">0</span></div>
+    </section>
+    <p class="status" id="status" aria-live="polite">Your turn — <span class="x">X</span></p>
+    <div class="board" id="board" role="grid" aria-label="Tic tac toe board"></div>
+    <div class="actions">
+      <button class="action primary" id="restart" type="button">↻ &nbsp;New round</button>
+      <button class="action" id="reset" type="button">Reset score</button>
+    </div>
+    <p class="hint">Pick any square to make your move</p>
+  </main>
+</body>
+</html>
